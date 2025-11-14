@@ -1,0 +1,48 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34302.85
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "VirtualAccountPortal.API", "VirtualAccountPortal.API\VirtualAccountPortal.API.csproj", "{FE00F42D-826C-4FA6-9651-D969E7865371}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "VirtualAccountPortal.Core", "VirtualAccountPortal.Core\VirtualAccountPortal.Core.csproj", "{F9E98B0E-D221-4968-BD93-05A02AB5A652}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "VirtualAccountPortal.Shared", "VirtualAccountPortal.Shared\VirtualAccountPortal.Shared.csproj", "{960B8E22-D567-4487-A1EF-58AAC5E477CC}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "VirtualAccountPortal.Infrastructure", "VirtualAccountPortal.Infrastructure\VirtualAccountPortal.Infrastructure.csproj", "{CE716FB8-AEA3-4F39-9E64-4DF94AE15538}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{C87D95CB-9294-44E4-A161-C365D07DB5C8}"
+	ProjectSection(SolutionItems) = preProject
+		.editorconfig = .editorconfig
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FE00F42D-826C-4FA6-9651-D969E7865371}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE00F42D-826C-4FA6-9651-D969E7865371}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FE00F42D-826C-4FA6-9651-D969E7865371}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FE00F42D-826C-4FA6-9651-D969E7865371}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F9E98B0E-D221-4968-BD93-05A02AB5A652}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F9E98B0E-D221-4968-BD93-05A02AB5A652}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F9E98B0E-D221-4968-BD93-05A02AB5A652}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F9E98B0E-D221-4968-BD93-05A02AB5A652}.Release|Any CPU.Build.0 = Release|Any CPU
+		{960B8E22-D567-4487-A1EF-58AAC5E477CC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{960B8E22-D567-4487-A1EF-58AAC5E477CC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{960B8E22-D567-4487-A1EF-58AAC5E477CC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{960B8E22-D567-4487-A1EF-58AAC5E477CC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CE716FB8-AEA3-4F39-9E64-4DF94AE15538}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CE716FB8-AEA3-4F39-9E64-4DF94AE15538}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CE716FB8-AEA3-4F39-9E64-4DF94AE15538}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CE716FB8-AEA3-4F39-9E64-4DF94AE15538}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {72B63AFA-EA86-4313-9E16-29ED6AA09A5D}
+	EndGlobalSection
+EndGlobal
